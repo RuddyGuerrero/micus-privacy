@@ -22,8 +22,8 @@ will update this page, at this same address, and tell you in the app before it s
 
 ## Contact
 
-Do you have a question or a concern about your privacy? Write to
-[rguerreroapps@gmail.com](mailto:rguerreroapps@gmail.com).
+Do you have a question, a suggestion or a concern about your privacy? Write to us at
+[rguerreroapps@gmail.com](mailto:rguerreroapps@gmail.com). We will be happy to help you.
 
 ---
 
@@ -53,5 +53,5 @@ que empiece.
 
 ## Contacto
 
-¿Tienes alguna pregunta o una duda sobre tu privacidad? Escríbenos a
-[rguerreroapps@gmail.com](mailto:rguerreroapps@gmail.com).
+¿Tienes alguna pregunta, una sugerencia o una duda sobre tu privacidad? Escríbenos a
+[rguerreroapps@gmail.com](mailto:rguerreroapps@gmail.com). Estaremos encantados de atenderte.
